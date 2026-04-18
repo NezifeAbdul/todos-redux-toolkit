@@ -97,7 +97,7 @@ const TodoApp = () => {
 
                 <div className="todo-form-card">
                     <p className="todo-form-title">
-                        {todo.editId ? '✦ Edit Task' : '✦ New Task'}
+                        {todo.editId ? '✦ Edit Task' : ' New Task'}
                     </p>
                     <form onSubmit={todoHandleSubmit}>
                         <div className="todo-input-group">
